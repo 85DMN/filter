@@ -1,0 +1,17 @@
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project-card {
+    flex: 1;
+    min-width: 30%;
+    justify-content: center;
+    /* margin: 10px; */
+}
+
+.item img {
+    width: 100%;
+    height: auto;
+}
